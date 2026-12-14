@@ -42,6 +42,10 @@ Here we tested the code by making a new file and a new folder, unfortunately we 
 
 Here we tried with more complex functions, we even managed to install an application through the micro shell.
 
+![image](screen/q63.png)
+
+Above you can see another example with the sleep command.
+
 
 
 
