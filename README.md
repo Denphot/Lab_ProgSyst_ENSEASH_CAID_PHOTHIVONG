@@ -38,6 +38,10 @@ Here we tested the code with several call of ls and fortune
 
 Here we tested the code by making a new file and a new folder, unfortunately we couldn't use cd to go inside the folder
 
+![image](screen/q62.png)
+
+here we tried with more complex fonctions, we even managed to install an application through the micro shell
+
 
 
 
