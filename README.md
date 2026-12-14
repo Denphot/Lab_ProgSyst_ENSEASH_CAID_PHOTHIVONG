@@ -32,6 +32,13 @@ Here we tested the code with several different case to ensure its functioning
 
 Here we tested the code with several call of ls and fortune 
 
+## Question 6
+
+![image](screen/q6.png)
+
+Here we tested the code by making a new file and a new folder, unfortunately we couldn't use cd to go inside the folder
+
+
 
 
 
