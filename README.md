@@ -52,7 +52,7 @@ Above you can see another example with the sleep command.
 
 ![image](screen/q7.png)
 
-In this here example, redirections are used to write the output of ls to the liste.txt file (Note that if it already exists, it will be rewritten due to the O_TRUNC flag).
+In this example here, redirections are used to write the output of ls to the liste.txt file (Note that if it already exists, it will be rewritten due to the O_TRUNC flag).
 The input redirection uses wc -l to count the number of lines in the liste.txt file.
 
 
