@@ -26,6 +26,12 @@ we can see here that our exit command works as intented
 
 Here we tested the code with several different case to ensure its functioning
 
+## Question 5
+
+![image](screen/q5.png)
+
+Here we tested the code with several call of ls and fortune 
+
 
 
 
