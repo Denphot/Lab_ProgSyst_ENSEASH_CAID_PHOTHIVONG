@@ -1,6 +1,8 @@
-# Lab_ProgSyst_ENSEASH_CAID_PHOTHIVONG_
+# Lab_ProgSyst_ENSEASH_CAID_PHOTHIVONG
 
-## Question 1
+The goal of these Lab sessions is to write a micro shell that can run commands.
+
+## Question 1, Welcome Message and prompt :
 
 ( each questions code is in the file enseahvi.c for question i, here for Q1 its in the file enseahv1.c )
 
@@ -8,31 +10,31 @@
 
 Here we can see in the terminal that our display have the intended behavior.
 
-## Question 2
+## Question 2, Input command and return output :
 
 ![image](screen/q2.png)
 
 Here we tested the code on the fortune function ( who doesn't take any argument ).
 
-## Question 3
+## Question 3, Exiting the shell via 'exit' or ctrl+d :
 
 ![image](screen/q3.png)
 
-we can see here that our exit command works as intended.
+We can see here that our exit command works as intended.
 
-## Question 4
+## Question 4, Return code or signal in the prompt :
 
 ![image](screen/q4.png)
 
 Here we tested the code with several different case to ensure its functioning.
 
-## Question 5
+## Question 5, Measuring clock_gettime to get the execution time :
 
 ![image](screen/q5.png)
 
-Here we tested the code with several call of ls and fortune.
+Here we tested the code with several call of ls and fortune, its displayed in ms for convenience.
 
-## Question 6
+## Question 6, Complex command execution with arguments :
 
 ![image](screen/q6.png)
 
@@ -46,7 +48,7 @@ Here we tried with more complex functions, we even managed to install an applica
 
 Above you can see another example with the sleep command.
 
-## Question 7
+## Question 7, Redirections management :
 
 ![image](screen/q7.png)
 
