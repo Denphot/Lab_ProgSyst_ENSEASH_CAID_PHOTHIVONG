@@ -6,41 +6,41 @@
 
 ![image](screen/q1.png)
 
-here we can see in the terminal that our display have the intented behavior
+Here we can see in the terminal that our display have the intended behavior.
 
 ## Question 2
 
 ![image](screen/q2.png)
 
-here we tested the code on the fortune fonction ( who doesnt take any argument )
+Here we tested the code on the fortune function ( who doesn't take any argument ).
 
 ## Question 3
 
 ![image](screen/q3.png)
 
-we can see here that our exit command works as intented
+we can see here that our exit command works as intended.
 
 ## Question 4
 
 ![image](screen/q4.png)
 
-Here we tested the code with several different case to ensure its functioning
+Here we tested the code with several different case to ensure its functioning.
 
 ## Question 5
 
 ![image](screen/q5.png)
 
-Here we tested the code with several call of ls and fortune 
+Here we tested the code with several call of ls and fortune.
 
 ## Question 6
 
 ![image](screen/q6.png)
 
-Here we tested the code by making a new file and a new folder, unfortunately we couldn't use cd to go inside the folder
+Here we tested the code by making a new file and a new folder, unfortunately we couldn't use cd to go inside the folder.
 
 ![image](screen/q62.png)
 
-here we tried with more complex fonctions, we even managed to install an application through the micro shell
+Here we tried with more complex functions, we even managed to install an application through the micro shell.
 
 
 
